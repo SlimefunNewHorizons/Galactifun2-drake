@@ -2,7 +2,7 @@
 /.settings
 /target
 /.idea
-/.kotlin
+.kotlin/
 *.iml
 .project
 .classpath
